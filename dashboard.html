@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - Parkly DZ</title>
+    <link rel="stylesheet" href="dashboard-style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-dark">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="14" fill="#3B82F6" stroke="#3B82F6" stroke-width="2"/>
+                        <path d="M16 8V16M16 16L10 22M16 16L22 22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Parkly</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-page="dashboard">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4z" fill="currentColor"/>
+                        <path d="M3 10a1 1 0 011-1h5a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6z" fill="currentColor"/>
+                        <path d="M14 9a1 1 0 011 1v6a1 1 0 01-1 1h-3a1 1 0 01-1-1v-6a1 1 0 011-1h3z" fill="currentColor"/>
+                    </svg>
+                    <span>الرئيسية</span>
+                </a>
+
+                <a href="#" class="nav-item" data-page="bookings">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-1.414 0l-2.414-2.414A1 1 0 06.5 18H4a2 2 0 01-2-2V4z" fill="currentColor"/>
+                    </svg>
+                    <span>الحجوزات</span>
+                </a>
+
+                <a href="#" class="nav-item" data-page="parkings">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z" fill="currentColor"/>
+                    </svg>
+                    <span>المواقف</span>
+                </a>
+
+                <a href="#" class="nav-item" data-page="analytics">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z" fill="currentColor"/>
+                    </svg>
+                    <span>التحليلات</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="index.html" class="back-link">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10.5 1.5H3a1.5 1.5 0 00-1.5 1.5v15a1.5 1.5 0 001.5 1.5h7.5M1 10h16M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>العودة للتطبيق</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-left">
+                    <h1>لوحة التحكم</h1>
+                    <p class="subtitle">مرحباً بك في Parkly DZ</p>
+                </div>
+                <div class="header-right">
+                    <div class="time-display" id="timeDisplay">14:30</div>
+                    <div class="user-info">
+                        <div class="user-avatar">👨‍💼</div>
+                        <div class="user-details">
+                            <p class="user-name">المدير</p>
+                            <p class="user-role">مسؤول</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Stats Section -->
+                <section id="dashboardPage" class="page-section active">
+                    <h2 class="section-title">ملخص اليوم</h2>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #DBEAFE; color: #0369A1;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="10.5" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-body">
+                                <p class="stat-label">إجمالي الحجوزات</p>
+                                <p class="stat-value" id="totalBookings">0</p>
+                                <p class="stat-change positive">↑ 12% هذا الشهر</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #D1FAE5; color: #047857;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2v20m10-10H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M12 5l4 4m-4-4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-body">
+                                <p class="stat-label">إجمالي الإيرادات</p>
+                                <p class="stat-value" id="totalRevenue">0 د.ج</p>
+                                <p class="stat-change positive">↑ 8% هذا الشهر</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #FED7AA; color: #B45309;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M9 6h12m-12 6h12m-12 6h12M3 6h.01M3 12h.01M3 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-body">
+                                <p class="stat-label">المواقف النشطة</p>
+                                <p class="stat-value" id="activeParkings">0</p>
+                                <p class="stat-change">من أصل 6 مواقف</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon" style="background: #FBCFE8; color: #BE185D;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-body">
+                                <p class="stat-label">متوسط وقت الحجز</p>
+                                <p class="stat-value" id="avgBookingTime">0 ساعة</p>
+                                <p class="stat-change">من إجمالي الحجوزات</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Charts Section -->
+                    <div class="charts-grid">
+                        <div class="chart-card">
+                            <h3>الحجوزات هذا الأسبوع</h3>
+                            <div class="mini-chart">
+                                <div class="bar" style="height: 60%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 75%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 85%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 70%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 90%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 80%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                                <div class="bar" style="height: 65%; background: linear-gradient(180deg, #3B82F6, #1E40AF);"></div>
+                            </div>
+                            <div class="chart-labels">
+                                <span>ح</span><span>ن</span><span>ث</span><span>ع</span><span>خ</span><span>ج</span><span>س</span>
+                            </div>
+                        </div>
+
+                        <div class="chart-card">
+                            <h3>توزيع الحجوزات حسب المواقف</h3>
+                            <div class="pie-chart">
+                                <div class="pie-segment" style="--rotation: 0deg; --size: 120deg; background: #3B82F6;"></div>
+                                <div class="pie-segment" style="--rotation: 120deg; --size: 100deg; background: #10B981;"></div>
+                                <div class="pie-segment" style="--rotation: 220deg; --size: 90deg; background: #F59E0B;"></div>
+                                <div class="pie-segment" style="--rotation: 310deg; --size: 50deg; background: #EF4444;"></div>
+                            </div>
+                            <div class="legend">
+                                <div class="legend-item"><span class="dot" style="background: #3B82F6;"></span>الميناء</div>
+                                <div class="legend-item"><span class="dot" style="background: #10B981;"></span>البليدة</div>
+                                <div class="legend-item"><span class="dot" style="background: #F59E0B;"></span>الشاطئ</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bookings Section -->
+                <section id="bookingsPage" class="page-section">
+                    <div class="page-header">
+                        <h2 class="section-title">الحجوزات النشطة</h2>
+                        <div class="filter-controls">
+                            <input type="text" id="searchBookings" placeholder="ابحث في الحجوزات..." class="search-input">
+                            <select id="statusFilter" class="filter-select">
+                                <option value="">جميع الحالات</option>
+                                <option value="active">نشط</option>
+                                <option value="completed">مكتمل</option>
+                                <option value="cancelled">ملغى</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>رقم الحجز</th>
+                                    <th>الموقف</th>
+                                    <th>التاريخ</th>
+                                    <th>المدة</th>
+                                    <th>السعر</th>
+                                    <th>الحالة</th>
+                                    <th>الإجراءات</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bookingsTable">
+                                <!-- Populated by JavaScript -->
+                            </tbody>
+                        </table>
+                        <div id="emptyState" class="empty-state">
+                            <p>لا توجد حجوزات بعد</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Parkings Section -->
+                <section id="parkingsPage" class="page-section">
+                    <h2 class="section-title">إدارة المواقف</h2>
+                    
+                    <div class="parkings-grid" id="parkingsGrid">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Analytics Section -->
+                <section id="analyticsPage" class="page-section">
+                    <h2 class="section-title">التحليلات</h2>
+                    
+                    <div class="analytics-grid">
+                        <div class="analytics-card">
+                            <h3>أفضل المواقف</h3>
+                            <div class="ranking-list" id="topParkings">
+                                <!-- Populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="analytics-card">
+                            <h3>أوقات الذروة</h3>
+                            <div class="peak-hours">
+                                <div class="peak-item">
+                                    <span class="time-period">8 صباحاً - 10 صباحاً</span>
+                                    <div class="peak-bar">
+                                        <div class="peak-fill" style="width: 95%;"></div>
+                                    </div>
+                                    <span class="peak-value">95%</span>
+                                </div>
+                                <div class="peak-item">
+                                    <span class="time-period">12 ظهراً - 2 مساءً</span>
+                                    <div class="peak-bar">
+                                        <div class="peak-fill" style="width: 75%;"></div>
+                                    </div>
+                                    <span class="peak-value">75%</span>
+                                </div>
+                                <div class="peak-item">
+                                    <span class="time-period">5 مساءً - 7 مساءً</span>
+                                    <div class="peak-bar">
+                                        <div class="peak-fill" style="width: 88%;"></div>
+                                    </div>
+                                    <span class="peak-value">88%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
